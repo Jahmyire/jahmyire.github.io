@@ -64,7 +64,7 @@ const featuredProjects: FeaturedProject[] = [
     tags: "Development & Design",
     label: "Launch team",
     description:
-      "REP's supplement brand. I was on the team that launched it, handle most of its development, and designed a number of its components and pages.",
+      "REP's supplement brand. I was part of the launch team and I'm still on it today, handling most of the development and designing a number of its components and pages.",
     size: "tall",
     offset: "lg:mt-12",
     delay: 0.12,
@@ -530,7 +530,7 @@ export default function Portfolio() {
           <Reveal
             as="a"
             href={`mailto:${CONTACT.email}`}
-            className="inline-block text-[clamp(2.5rem,6vw,5rem)] lg:text-[clamp(1.75rem,2.9vw,3.25rem)] font-light leading-tight hover:italic break-all lg:break-normal"
+            className="inline-block whitespace-nowrap text-[34px] sm:text-[clamp(2.5rem,6vw,5rem)] lg:text-[clamp(1.75rem,2.9vw,3.25rem)] font-light leading-tight hover:italic"
           >
             {CONTACT.email}
           </Reveal>
