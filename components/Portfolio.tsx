@@ -49,7 +49,7 @@ const featuredProjects: FeaturedProject[] = [
   {
     title: "REP Fitness",
     href: "https://repfitness.com/",
-    image: "/rep.png",
+    image: "/rep.webp",
     tags: "Full-Stack Engineering",
     label: "15,000+ orders a month",
     description:
@@ -60,7 +60,7 @@ const featuredProjects: FeaturedProject[] = [
   {
     title: "Purist",
     href: "https://www.puristnutrition.com/",
-    image: "/purist.jpg",
+    image: "/purist.webp",
     tags: "Development & Design",
     label: "Launch team",
     description:
@@ -73,7 +73,7 @@ const featuredProjects: FeaturedProject[] = [
   {
     title: "Spriteley",
     note: "No longer active",
-    image: "/spriteley.png",
+    image: "/spriteley.webp",
     tags: "Design & Development",
     label: "Built from scratch",
     description:
@@ -85,7 +85,7 @@ const featuredProjects: FeaturedProject[] = [
   {
     title: "Madison Avenue Couture",
     href: "https://madisonavenuecouture.com/",
-    image: "/mac.jpg",
+    image: "/mac.webp",
     tags: "Frontend Development",
     label: "Where SEO clicked",
     description:
@@ -98,7 +98,7 @@ const featuredProjects: FeaturedProject[] = [
   {
     title: "Crystorama",
     href: "https://www.crystorama.com/",
-    image: "/crystorama.jpg",
+    image: "/crystorama.webp",
     tags: "Design & Development",
     label: "The first launch",
     description:
@@ -110,7 +110,7 @@ const featuredProjects: FeaturedProject[] = [
   {
     title: "BrochuWalker",
     href: "https://www.brochuwalker.com/",
-    image: "/bw.jpg",
+    image: "/bw.webp",
     tags: "Frontend Development",
     label: "A new look every other week",
     description:
@@ -203,7 +203,7 @@ type PersonalProject = {
 const personalProjects: PersonalProject[] = [
   {
     title: "Dystopo",
-    image: "/dystopo.png",
+    image: "/dystopo.webp",
     href: "https://dystopo.vercel.app",
     status: "Live",
     description:
